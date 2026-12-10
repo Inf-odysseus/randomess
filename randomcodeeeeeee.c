@@ -7,7 +7,7 @@ int main()
     printf("Enter two numbers: ");
     scanf("%lf %lf", &num1, &num2);
 
-    product = num1 * num2;
+    product = num1/num2;
 
     printf("Product = %.02lf\n", product);
 
